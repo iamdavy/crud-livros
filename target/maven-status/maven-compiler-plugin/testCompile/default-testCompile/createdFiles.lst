@@ -1,0 +1,3 @@
+crud\livros\repository\LivroRepositoryJDBCTest.class
+crud\livros\service\LivroServiceTest.class
+crud\livros\repository\LivroRepositoryJPATest.class

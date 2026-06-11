@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  app:
+    build: .
+    volumes:
+      - ./h2data:/app/data
+    stdin_open: true # permite interatividade no console
+    tty: true

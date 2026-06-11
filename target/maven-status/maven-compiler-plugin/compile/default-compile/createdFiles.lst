@@ -1,0 +1,9 @@
+crud\livros\repository\LivroRepository.class
+crud\livros\config\JPAUtil.class
+crud\livros\repository\LivroRepositoryJDBC.class
+crud\livros\config\ConexaoBanco.class
+crud\livros\ui\MenuConsole.class
+crud\livros\model\Livro.class
+crud\livros\service\LivroService.class
+crud\livros\Main.class
+crud\livros\repository\LivroRepositoryJPA.class
